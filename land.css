@@ -1,0 +1,101 @@
+@import url("https://fonts.googleapis.com/css2?family=Georama:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  padding: 0px;
+  margin: 0px;
+  font-family: "Georama", sans-serif;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-right: 20px;
+}
+.left-side-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ZP img {
+  width: 100px;
+  height: 100px;
+}
+.ZP h1 {
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 130%;
+}
+.ZP span {
+  color: #7f67be;
+}
+.right-side-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.SU {
+  width: 123px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid #2a292c;
+  background-color: transparent;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 130%;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+.top-part {
+  background-image: url("images/Calendar\ -\ Events2.png"),
+    linear-gradient(to bottom left, white, #ffffff, #6750a4);
+  background-repeat: no-repeat, no-repeat;
+  background-size: 50rem, auto;
+  background-position: bottom right, left, right;
+  padding: 20px;
+  padding-bottom: 0px;
+  padding-right: 0px;
+  margin: 0px;
+}
+h1 {
+  font-size: 64px;
+  font-weight: 500;
+  line-height: 130%;
+}
+h6 {
+  color: #78767d;
+  font-size: 20px;
+  font-weight: 400;
+}
+.gs-container {
+  padding-top: 20px;
+  display: flex;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+.gs-one {
+  width: 123px;
+  height: 38px;
+  border-radius: 10px;
+  border: none;
+  background-color: #7f67be;
+  color: white;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 130%;
+}
+.gs-two {
+  width: 123px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid #2a292c;
+  background-color: transparent;
+  color: #2a292c;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 130%;
+}
+.user-img {
+  margin-bottom: 0px;
+}
